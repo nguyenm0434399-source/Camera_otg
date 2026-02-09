@@ -1,0 +1,10 @@
+flask
+flask-socketio
+eventlet
+psycopg2-binary
+gunicorn
+eventlet
+flask
+flask-socketio
+gunicorn
+psycopg2-binary
